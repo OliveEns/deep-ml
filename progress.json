@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:21:44.643Z",
+  "generated_at": "2026-12-27T12:58:21.034Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -183,6 +183,19 @@
       "path": "math/0002-multivariate-calculus",
       "first_solved_at": "2026-12-27T12:21:45.092Z",
       "last_pushed_at": "2026-12-27T12:21:45.092Z"
+    },
+    "intuition:scores-into-chances": {
+      "kind": "intuition",
+      "id": "scores-into-chances",
+      "title": "Scores into chances",
+      "difficulty": "easy",
+      "category": "Probabilities from scores",
+      "url": "https://www.deep-ml.com/intuition/scores-into-chances",
+      "path": "intuition/scores-into-chances-scores-into-chances",
+      "first_solved_at": "2026-12-27T12:58:21.539Z",
+      "last_pushed_at": "2026-12-27T12:58:21.539Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }

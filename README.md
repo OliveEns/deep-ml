@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**15** solved · 4 problems · 0 labs · 6 math · 5 intuition
+**16** solved · 4 problems · 0 labs · 6 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -37,6 +37,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-25 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-25 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-25 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
+| [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-27 | [solution](intuition/scores-into-chances-scores-into-chances) |
 
 ---
 
