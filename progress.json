@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:28:28.918Z",
+  "generated_at": "2026-12-28T15:39:13.909Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -220,6 +220,19 @@
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-12-28T15:28:28.648Z",
       "last_pushed_at": "2026-12-28T15:28:28.648Z"
+    },
+    "intuition:who-to-listen-to": {
+      "kind": "intuition",
+      "id": "who-to-listen-to",
+      "title": "Who should “it” listen to?",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/who-to-listen-to",
+      "path": "intuition/who-to-listen-to-who-should-it-listen-to",
+      "first_solved_at": "2026-12-28T15:39:13.664Z",
+      "last_pushed_at": "2026-12-28T15:39:13.664Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
