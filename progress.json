@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:19:21.746Z",
+  "generated_at": "2026-12-30T14:28:49.539Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -270,6 +270,19 @@
       "last_pushed_at": "2026-12-29T16:19:18.104Z",
       "language": "python",
       "lines": 15
+    },
+    "intuition:dont-peek": {
+      "kind": "intuition",
+      "id": "dont-peek",
+      "title": "Don’t peek",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/dont-peek",
+      "path": "intuition/dont-peek-don-t-peek",
+      "first_solved_at": "2026-12-30T14:28:49.584Z",
+      "last_pushed_at": "2026-12-30T14:28:49.584Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
