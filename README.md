@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**31** solved · 10 problems · 0 labs · 8 math · 13 intuition
+**32** solved · 10 problems · 0 labs · 8 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -46,6 +46,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-30 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-31 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-25 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
+| [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2027-01-02 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-31 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-25 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-25 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
