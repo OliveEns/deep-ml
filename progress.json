@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:47:01.729Z",
+  "generated_at": "2027-01-02T12:55:38.415Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -411,6 +411,19 @@
       "path": "problems/0884-compute-a-gradient-with-pytorch-autograd",
       "first_solved_at": "2027-01-02T12:47:02.103Z",
       "last_pushed_at": "2027-01-02T12:47:02.103Z",
+      "language": "python",
+      "lines": 12
+    },
+    "intuition:how-surprising": {
+      "kind": "intuition",
+      "id": "how-surprising",
+      "title": "How surprising?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/how-surprising",
+      "path": "intuition/how-surprising-how-surprising",
+      "first_solved_at": "2027-01-02T12:55:38.794Z",
+      "last_pushed_at": "2027-01-02T12:55:38.794Z",
       "language": "python",
       "lines": 12
     }
